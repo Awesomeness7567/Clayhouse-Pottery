@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Clayhouse pottery classes, family events, and creative parties in Idaho Falls."
+    />
+    <title>Clayhouse Pottery | Make memories. Make something.</title>
+    <link rel="icon" type="image/png" href="images/clayhouse-favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="#top" aria-label="Clayhouse home"
+          ><img
+            class="brand-logo"
+            src="images/clayhouse-logo.png"
+            alt="Clayhouse Pottery"
+        /></a>
+        <nav aria-label="Primary navigation">
+          <button
+            class="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul id="navLinks">
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#events">Family Events</a></li>
+            <li><a href="#parties">Parties</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+        <button class="btn btn-primary book-open">Book a Class</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy-column">
+            <div class="hero-copy-content">
+              <h1>Make memories.<br />Make something.</h1>
+              <p class="hero-copy">
+                Hands-on pottery classes and creative experiences for every age.
+                Slow down, get your hands dirty, and leave with something you
+                made together.
+              </p>
+              <div class="hero-buttons">
+                <button class="btn btn-primary book-open">See Classes</button
+                ><a class="btn btn-outline" href="#events"
+                  >Plan a Family Event</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img
+              class="hero-image"
+              src="images/hero-family-pottery.jpg"
+              alt="A family enjoying a pottery class together"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="classes" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Find your kind of hands-on fun.</h2>
+            <p>
+              Short, friendly sessions make it easy for beginners and little
+              makers to jump in.
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <img
+                class="card-image"
+                src="images/family-pottery-classes.jpg"
+                alt="Hands shaping a pottery bowl"
+              />
+              <div class="card-body">
+                <h3>Family Pottery Classes</h3>
+                <p>
+                  Make a memory together at the wheel. Designed for makers ages
+                  6 and up.
+                </p>
+                <a href="#schedule" class="text-link">Explore classes →</a>
+              </div>
+            </article>
+            <article id="parties" class="card">
+              <img
+                class="card-image"
+                src="images/birthday-parties.jpg"
+                alt="Colorful pottery supplies for a birthday party"
+              />
+              <div class="card-body">
+                <h3>Birthday Parties</h3>
+                <p>
+                  A creative celebration with clay, color, and a keepsake every
+                  guest can be proud of.
+                </p>
+                <a href="#events" class="text-link">Plan a party →</a>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                class="card-image"
+                src="images/open-studio.jpg"
+                alt="Finished glazed pottery bowls"
+              />
+              <div class="card-body">
+                <h3>Open Studio</h3>
+                <p>
+                  Already know the basics? Drop in for relaxed studio time and
+                  make at your own pace.
+                </p>
+                <a href="#schedule" class="text-link">See studio times →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="band">
+        <div class="container band-grid">
+          <h2>A little messy.<br />A lot meaningful.</h2>
+          <div>
+            <p class="band-copy">
+              Clayhouse is a neighborhood pottery studio built around
+              connection. We welcome first-timers, curious kids, date-night
+              makers, and anyone who wants to try something new without needing
+              to be “good at art.”
+            </p>
+            <div class="steps">
+              <div class="step">
+                <strong>01</strong>
+                <h3>Choose your experience</h3>
+                <p>Pick a class, event, or open studio session.</p>
+              </div>
+              <div class="step">
+                <strong>02</strong>
+                <h3>Make something together</h3>
+                <p>Our instructors guide every step.</p>
+              </div>
+              <div class="step">
+                <strong>03</strong>
+                <h3>Take home the feeling</h3>
+                <p>We glaze and fire your finished pieces.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="schedule" class="section schedule">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Upcoming classes</h2>
+            <p>
+              Reserve a spot online. We’ll have the tools, clay, and aprons
+              ready for you.
+            </p>
+          </div>
+          <div class="class-list">
+            <div class="class-row">
+              <strong>Family Wheel Night</strong><span>Thu, Oct 12</span
+              ><span>6:00 PM · $42</span
+              ><button
+                class="btn btn-primary book-open"
+                data-class="Family Wheel Night"
+              >
+                Reserve
+              </button>
+            </div>
+            <div class="class-row">
+              <strong>Little Makers: Handbuilding</strong
+              ><span>Sat, Oct 14</span><span>10:00 AM · $28</span
+              ><button
+                class="btn btn-primary book-open"
+                data-class="Little Makers: Handbuilding"
+              >
+                Reserve
+              </button>
+            </div>
+            <div class="class-row">
+              <strong>Parent + Me Pottery</strong><span>Sun, Oct 15</span
+              ><span>2:00 PM · $38</span
+              ><button
+                class="btn btn-primary book-open"
+                data-class="Parent + Me Pottery"
+              >
+                Reserve
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="events" class="section">
+        <div class="container faq">
+          <div>
+            <div class="eyebrow">Plan a good day</div>
+            <h2>Questions before you get your hands dirty?</h2>
+            <p class="hero-copy">
+              We’ve got the practical details covered so you can focus on
+              making.
+            </p>
+            <button class="btn btn-primary book-open">
+              Ask about an event
+            </button>
+          </div>
+          <div>
+            <details open>
+              <summary>Do we need pottery experience?</summary>
+              <p>
+                Not at all. Our instructors demonstrate every project and help
+                each maker work at a comfortable pace.
+              </p>
+            </details>
+            <details>
+              <summary>What should we wear?</summary>
+              <p>
+                Comfortable clothes and closed-toe shoes are best. Clay washes
+                out easily, but you may still want to leave your favorite
+                sweater at home.
+              </p>
+            </details>
+            <details>
+              <summary>Can I book a private family party?</summary>
+              <p>
+                Yes. Tell us your group size, preferred date, and the kind of
+                experience you want, and we’ll help build a simple plan.
+              </p>
+            </details>
+            <details>
+              <summary>Where is Clayhouse?</summary>
+              <p>
+                We’re based in Idaho Falls, Idaho. Exact studio directions and
+                parking details are included with your booking confirmation.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand footer-brand" href="#top">
+              <img
+                class="brand-logo"
+                src="images/clayhouse-logo.png"
+                alt="Clayhouse Pottery"
+              />
+              <img
+                class="brand-logo footer-wordmark"
+                src="images/clayhouse-logo.png"
+                alt=""
+                aria-hidden="true"
+              />
+            </a>
+            <p class="footer-description">
+              A welcoming pottery studio for families, friends, and curious
+              first-timers.
+            </p>
+          </div>
+          <div>
+            <h3>Visit</h3>
+            <p>
+              Idaho Falls, Idaho<br />Tue–Sat · 10 AM–8 PM<br /><a
+                href="tel:+12085550142"
+                >(208) 555-0142</a
+              >
+            </p>
+          </div>
+          <div>
+            <h3>Stay in the loop</h3>
+            <p>Get class announcements and creative ideas in your inbox.</p>
+            <button class="btn btn-light book-open">Join the list</button>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © 2026 Clayhouse Pottery · Made with clay and care.
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal-backdrop"
+      id="bookingModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal">
+        <button class="modal-close" aria-label="Close booking form">×</button>
+        <div class="eyebrow">Let’s make a plan</div>
+        <h2 id="modalTitle">Book your Clayhouse experience.</h2>
+        <p>Send a request and we’ll follow up with availability.</p>
+        <form id="bookingForm">
+          <div class="form-grid">
+            <label
+              >Name<input
+                required
+                name="name"
+                autocomplete="name"
+                placeholder="Your name" /></label
+            ><label
+              >Email<input
+                required
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com" /></label
+            ><label
+              >Experience<select name="experience">
+                <option>Family Wheel Night</option>
+                <option>Little Makers: Handbuilding</option>
+                <option>Parent + Me Pottery</option>
+                <option>Birthday or private event</option>
+                <option>Open studio</option>
+              </select></label
+            ><label>Preferred date<input type="date" name="date" /></label
+            ><label class="full"
+              >Anything we should know?<textarea
+                name="message"
+                placeholder="Group size, ages, questions…"
+              ></textarea></label
+            ><button class="btn btn-primary full" type="submit">
+              Send booking request
+            </button>
+          </div>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
